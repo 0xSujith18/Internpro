@@ -1,0 +1,2474 @@
+{
+  "meta": {
+    "generatedAt": "2026-02-13T23:15:34.019Z",
+    "counts": {
+      "users": 75,
+      "companies": 12,
+      "internships": 120,
+      "applications": 400
+    }
+  },
+  "companies": [
+    {
+      "name": "Company 1",
+      "industry": "EdTech",
+      "location": "Mumbai"
+    },
+    {
+      "name": "Company 2",
+      "industry": "Health",
+      "location": "Delhi"
+    },
+    {
+      "name": "Company 3",
+      "industry": "AI",
+      "location": "Chennai"
+    },
+    {
+      "name": "Company 4",
+      "industry": "E-commerce",
+      "location": "Remote"
+    },
+    {
+      "name": "Company 5",
+      "industry": "Energy",
+      "location": "Bengaluru"
+    },
+    {
+      "name": "Company 6",
+      "industry": "FinTech",
+      "location": "Mumbai"
+    },
+    {
+      "name": "Company 7",
+      "industry": "EdTech",
+      "location": "Delhi"
+    },
+    {
+      "name": "Company 8",
+      "industry": "Health",
+      "location": "Chennai"
+    },
+    {
+      "name": "Company 9",
+      "industry": "AI",
+      "location": "Remote"
+    },
+    {
+      "name": "Company 10",
+      "industry": "E-commerce",
+      "location": "Bengaluru"
+    },
+    {
+      "name": "Company 11",
+      "industry": "Energy",
+      "location": "Mumbai"
+    },
+    {
+      "name": "Company 12",
+      "industry": "FinTech",
+      "location": "Delhi"
+    }
+  ],
+  "users": [
+    {
+      "name": "User 1",
+      "email": "user1@example.com",
+      "university": "University 6",
+      "skills": [
+        "React",
+        "TensorFlow",
+        "JavaScript",
+        "CSS",
+        "Python"
+      ]
+    },
+    {
+      "name": "User 2",
+      "email": "user2@example.com",
+      "university": "University 4",
+      "skills": [
+        "CSS",
+        "Django"
+      ]
+    },
+    {
+      "name": "User 3",
+      "email": "user3@example.com",
+      "university": "University 5",
+      "skills": [
+        "CSS",
+        "SQL",
+        "Python"
+      ]
+    },
+    {
+      "name": "User 4",
+      "email": "user4@example.com",
+      "university": "University 20",
+      "skills": [
+        "React",
+        "MongoDB",
+        "JavaScript",
+        "TensorFlow"
+      ]
+    },
+    {
+      "name": "User 5",
+      "email": "user5@example.com",
+      "university": "University 2",
+      "skills": [
+        "HTML",
+        "Node.js",
+        "React",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "User 6",
+      "email": "user6@example.com",
+      "university": "University 19",
+      "skills": [
+        "Django",
+        "TensorFlow",
+        "React",
+        "Python",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 7",
+      "email": "user7@example.com",
+      "university": "University 2",
+      "skills": [
+        "HTML",
+        "JavaScript",
+        "Python"
+      ]
+    },
+    {
+      "name": "User 8",
+      "email": "user8@example.com",
+      "university": "University 17",
+      "skills": [
+        "SQL",
+        "MongoDB",
+        "CSS",
+        "Django"
+      ]
+    },
+    {
+      "name": "User 9",
+      "email": "user9@example.com",
+      "university": "University 19",
+      "skills": [
+        "Python",
+        "React",
+        "TensorFlow",
+        "Django"
+      ]
+    },
+    {
+      "name": "User 10",
+      "email": "user10@example.com",
+      "university": "University 7",
+      "skills": [
+        "React",
+        "HTML",
+        "SQL",
+        "Python",
+        "TensorFlow"
+      ]
+    },
+    {
+      "name": "User 11",
+      "email": "user11@example.com",
+      "university": "University 11",
+      "skills": [
+        "Django",
+        "Node.js",
+        "TensorFlow",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 12",
+      "email": "user12@example.com",
+      "university": "University 7",
+      "skills": [
+        "JavaScript",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 13",
+      "email": "user13@example.com",
+      "university": "University 2",
+      "skills": [
+        "React",
+        "SQL",
+        "TensorFlow",
+        "Django",
+        "CSS"
+      ]
+    },
+    {
+      "name": "User 14",
+      "email": "user14@example.com",
+      "university": "University 11",
+      "skills": [
+        "CSS",
+        "TensorFlow",
+        "React",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 15",
+      "email": "user15@example.com",
+      "university": "University 11",
+      "skills": [
+        "MongoDB",
+        "Python",
+        "SQL",
+        "JavaScript",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 16",
+      "email": "user16@example.com",
+      "university": "University 19",
+      "skills": [
+        "Django",
+        "JavaScript",
+        "TensorFlow",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "User 17",
+      "email": "user17@example.com",
+      "university": "University 20",
+      "skills": [
+        "Django",
+        "HTML",
+        "Node.js",
+        "SQL",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "User 18",
+      "email": "user18@example.com",
+      "university": "University 15",
+      "skills": [
+        "JavaScript",
+        "Node.js",
+        "TensorFlow"
+      ]
+    },
+    {
+      "name": "User 19",
+      "email": "user19@example.com",
+      "university": "University 2",
+      "skills": [
+        "Python",
+        "Node.js",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 20",
+      "email": "user20@example.com",
+      "university": "University 16",
+      "skills": [
+        "SQL",
+        "Django",
+        "JavaScript",
+        "Python",
+        "CSS"
+      ]
+    },
+    {
+      "name": "User 21",
+      "email": "user21@example.com",
+      "university": "University 17",
+      "skills": [
+        "TensorFlow",
+        "HTML",
+        "JavaScript",
+        "Python",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "User 22",
+      "email": "user22@example.com",
+      "university": "University 16",
+      "skills": [
+        "HTML",
+        "React",
+        "MongoDB",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "User 23",
+      "email": "user23@example.com",
+      "university": "University 5",
+      "skills": [
+        "Python",
+        "MongoDB",
+        "CSS"
+      ]
+    },
+    {
+      "name": "User 24",
+      "email": "user24@example.com",
+      "university": "University 7",
+      "skills": [
+        "Node.js",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "User 25",
+      "email": "user25@example.com",
+      "university": "University 10",
+      "skills": [
+        "CSS",
+        "SQL",
+        "TensorFlow",
+        "Python"
+      ]
+    },
+    {
+      "name": "User 26",
+      "email": "user26@example.com",
+      "university": "University 16",
+      "skills": [
+        "Django",
+        "CSS",
+        "React",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 27",
+      "email": "user27@example.com",
+      "university": "University 6",
+      "skills": [
+        "SQL",
+        "HTML",
+        "TensorFlow",
+        "React",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "User 28",
+      "email": "user28@example.com",
+      "university": "University 14",
+      "skills": [
+        "MongoDB",
+        "SQL",
+        "JavaScript",
+        "TensorFlow"
+      ]
+    },
+    {
+      "name": "User 29",
+      "email": "user29@example.com",
+      "university": "University 9",
+      "skills": [
+        "Node.js",
+        "Django",
+        "JavaScript",
+        "CSS",
+        "TensorFlow"
+      ]
+    },
+    {
+      "name": "User 30",
+      "email": "user30@example.com",
+      "university": "University 9",
+      "skills": [
+        "CSS",
+        "SQL"
+      ]
+    },
+    {
+      "name": "User 31",
+      "email": "user31@example.com",
+      "university": "University 6",
+      "skills": [
+        "CSS",
+        "SQL",
+        "MongoDB",
+        "TensorFlow",
+        "Python"
+      ]
+    },
+    {
+      "name": "User 32",
+      "email": "user32@example.com",
+      "university": "University 8",
+      "skills": [
+        "HTML",
+        "Node.js",
+        "MongoDB",
+        "SQL"
+      ]
+    },
+    {
+      "name": "User 33",
+      "email": "user33@example.com",
+      "university": "University 20",
+      "skills": [
+        "CSS",
+        "MongoDB",
+        "React"
+      ]
+    },
+    {
+      "name": "User 34",
+      "email": "user34@example.com",
+      "university": "University 20",
+      "skills": [
+        "Python",
+        "MongoDB",
+        "Django",
+        "CSS",
+        "React"
+      ]
+    },
+    {
+      "name": "User 35",
+      "email": "user35@example.com",
+      "university": "University 8",
+      "skills": [
+        "Django",
+        "TensorFlow",
+        "HTML",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "User 36",
+      "email": "user36@example.com",
+      "university": "University 15",
+      "skills": [
+        "TensorFlow",
+        "React",
+        "Django",
+        "Python",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 37",
+      "email": "user37@example.com",
+      "university": "University 6",
+      "skills": [
+        "SQL",
+        "Python"
+      ]
+    },
+    {
+      "name": "User 38",
+      "email": "user38@example.com",
+      "university": "University 18",
+      "skills": [
+        "MongoDB",
+        "TensorFlow",
+        "Python"
+      ]
+    },
+    {
+      "name": "User 39",
+      "email": "user39@example.com",
+      "university": "University 17",
+      "skills": [
+        "Node.js",
+        "React",
+        "SQL",
+        "Django"
+      ]
+    },
+    {
+      "name": "User 40",
+      "email": "user40@example.com",
+      "university": "University 9",
+      "skills": [
+        "SQL",
+        "TensorFlow",
+        "HTML"
+      ]
+    },
+    {
+      "name": "User 41",
+      "email": "user41@example.com",
+      "university": "University 10",
+      "skills": [
+        "MongoDB",
+        "React"
+      ]
+    },
+    {
+      "name": "User 42",
+      "email": "user42@example.com",
+      "university": "University 16",
+      "skills": [
+        "HTML",
+        "SQL",
+        "TensorFlow",
+        "Django"
+      ]
+    },
+    {
+      "name": "User 43",
+      "email": "user43@example.com",
+      "university": "University 19",
+      "skills": [
+        "TensorFlow",
+        "CSS",
+        "React"
+      ]
+    },
+    {
+      "name": "User 44",
+      "email": "user44@example.com",
+      "university": "University 11",
+      "skills": [
+        "Node.js",
+        "Django",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "User 45",
+      "email": "user45@example.com",
+      "university": "University 11",
+      "skills": [
+        "JavaScript",
+        "Python",
+        "HTML",
+        "Node.js"
+      ]
+    },
+    {
+      "name": "User 46",
+      "email": "user46@example.com",
+      "university": "University 5",
+      "skills": [
+        "MongoDB",
+        "TensorFlow",
+        "Django",
+        "SQL"
+      ]
+    },
+    {
+      "name": "User 47",
+      "email": "user47@example.com",
+      "university": "University 14",
+      "skills": [
+        "Node.js",
+        "React"
+      ]
+    },
+    {
+      "name": "User 48",
+      "email": "user48@example.com",
+      "university": "University 12",
+      "skills": [
+        "SQL",
+        "Django"
+      ]
+    },
+    {
+      "name": "User 49",
+      "email": "user49@example.com",
+      "university": "University 13",
+      "skills": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Django"
+      ]
+    },
+    {
+      "name": "User 50",
+      "email": "user50@example.com",
+      "university": "University 3",
+      "skills": [
+        "TensorFlow",
+        "React",
+        "JavaScript",
+        "MongoDB",
+        "Django"
+      ]
+    }
+  ],
+  "internships": [
+    {
+      "title": "Frontend Intern",
+      "company": "698fb095f24d470c0fccb83a",
+      "description": "Work on Frontend Intern tasks at Company 10",
+      "location": "Bengaluru",
+      "stipend": 10000,
+      "durationWeeks": 16,
+      "tags": [
+        "DevOps",
+        "Data",
+        "Kubernetes"
+      ],
+      "postedAt": "2026-01-10T23:15:33.986Z"
+    },
+    {
+      "title": "Backend Intern",
+      "company": "698fb095f24d470c0fccb839",
+      "description": "Work on Backend Intern tasks at Company 9",
+      "location": "Remote",
+      "stipend": 10000,
+      "durationWeeks": 8,
+      "tags": [
+        "DevOps",
+        "Node"
+      ],
+      "postedAt": "2025-12-24T23:15:33.986Z"
+    },
+    {
+      "title": "Fullstack Intern",
+      "company": "698fb095f24d470c0fccb83c",
+      "description": "Work on Fullstack Intern tasks at Company 12",
+      "location": "Delhi",
+      "stipend": 0,
+      "durationWeeks": 12,
+      "tags": [
+        "Kubernetes",
+        "Docker"
+      ],
+      "postedAt": "2025-12-20T23:15:33.986Z"
+    },
+    {
+      "title": "ML Intern",
+      "company": "698fb095f24d470c0fccb831",
+      "description": "Work on ML Intern tasks at Company 1",
+      "location": "Mumbai",
+      "stipend": 10000,
+      "durationWeeks": 12,
+      "tags": [
+        "ML"
+      ],
+      "postedAt": "2026-01-24T23:15:33.986Z"
+    },
+    {
+      "title": "Data Science Intern",
+      "company": "698fb095f24d470c0fccb832",
+      "description": "Work on Data Science Intern tasks at Company 2",
+      "location": "Delhi",
+      "stipend": 15000,
+      "durationWeeks": 12,
+      "tags": [
+        "React",
+        "Kubernetes",
+        "ML"
+      ],
+      "postedAt": "2026-01-29T23:15:33.986Z"
+    },
+    {
+      "title": "DevOps Intern",
+      "company": "698fb095f24d470c0fccb837",
+      "description": "Work on DevOps Intern tasks at Company 7",
+      "location": "Delhi",
+      "stipend": 10000,
+      "durationWeeks": 8,
+      "tags": [
+        "DevOps",
+        "Python"
+      ],
+      "postedAt": "2026-01-23T23:15:33.986Z"
+    },
+    {
+      "title": "Product Intern",
+      "company": "698fb095f24d470c0fccb839",
+      "description": "Work on Product Intern tasks at Company 9",
+      "location": "Remote",
+      "stipend": 5000,
+      "durationWeeks": 10,
+      "tags": [
+        "Kubernetes",
+        "Python",
+        "Data"
+      ],
+      "postedAt": "2026-01-02T23:15:33.986Z"
+    },
+    {
+      "title": "Frontend Intern",
+      "company": "698fb095f24d470c0fccb83b",
+      "description": "Work on Frontend Intern tasks at Company 11",
+      "location": "Mumbai",
+      "stipend": 15000,
+      "durationWeeks": 12,
+      "tags": [
+        "Data",
+        "Python",
+        "Node"
+      ],
+      "postedAt": "2025-12-15T23:15:33.986Z"
+    },
+    {
+      "title": "Backend Intern",
+      "company": "698fb095f24d470c0fccb83b",
+      "description": "Work on Backend Intern tasks at Company 11",
+      "location": "Mumbai",
+      "stipend": 15000,
+      "durationWeeks": 12,
+      "tags": [
+        "React"
+      ],
+      "postedAt": "2026-01-20T23:15:33.986Z"
+    },
+    {
+      "title": "Fullstack Intern",
+      "company": "698fb095f24d470c0fccb837",
+      "description": "Work on Fullstack Intern tasks at Company 7",
+      "location": "Delhi",
+      "stipend": 10000,
+      "durationWeeks": 12,
+      "tags": [
+        "DevOps",
+        "Python",
+        "Node"
+      ],
+      "postedAt": "2026-02-10T23:15:33.986Z"
+    },
+    {
+      "title": "ML Intern",
+      "company": "698fb095f24d470c0fccb832",
+      "description": "Work on ML Intern tasks at Company 2",
+      "location": "Delhi",
+      "stipend": 10000,
+      "durationWeeks": 8,
+      "tags": [
+        "Docker",
+        "DevOps"
+      ],
+      "postedAt": "2026-01-08T23:15:33.986Z"
+    },
+    {
+      "title": "Data Science Intern",
+      "company": "698fb095f24d470c0fccb833",
+      "description": "Work on Data Science Intern tasks at Company 3",
+      "location": "Chennai",
+      "stipend": 0,
+      "durationWeeks": 12,
+      "tags": [
+        "DevOps",
+        "Data",
+        "Docker"
+      ],
+      "postedAt": "2026-02-01T23:15:33.986Z"
+    },
+    {
+      "title": "DevOps Intern",
+      "company": "698fb095f24d470c0fccb837",
+      "description": "Work on DevOps Intern tasks at Company 7",
+      "location": "Delhi",
+      "stipend": 0,
+      "durationWeeks": 12,
+      "tags": [
+        "ML"
+      ],
+      "postedAt": "2026-01-30T23:15:33.986Z"
+    },
+    {
+      "title": "Product Intern",
+      "company": "698fb095f24d470c0fccb831",
+      "description": "Work on Product Intern tasks at Company 1",
+      "location": "Mumbai",
+      "stipend": 10000,
+      "durationWeeks": 10,
+      "tags": [
+        "Python",
+        "DevOps",
+        "Node"
+      ],
+      "postedAt": "2026-01-15T23:15:33.986Z"
+    },
+    {
+      "title": "Frontend Intern",
+      "company": "698fb095f24d470c0fccb832",
+      "description": "Work on Frontend Intern tasks at Company 2",
+      "location": "Delhi",
+      "stipend": 15000,
+      "durationWeeks": 12,
+      "tags": [
+        "Kubernetes",
+        "ML"
+      ],
+      "postedAt": "2026-02-08T23:15:33.986Z"
+    },
+    {
+      "title": "Backend Intern",
+      "company": "698fb095f24d470c0fccb835",
+      "description": "Work on Backend Intern tasks at Company 5",
+      "location": "Bengaluru",
+      "stipend": 5000,
+      "durationWeeks": 8,
+      "tags": [
+        "Kubernetes",
+        "ML"
+      ],
+      "postedAt": "2026-01-24T23:15:33.986Z"
+    },
+    {
+      "title": "Fullstack Intern",
+      "company": "698fb095f24d470c0fccb83b",
+      "description": "Work on Fullstack Intern tasks at Company 11",
+      "location": "Mumbai",
+      "stipend": 0,
+      "durationWeeks": 8,
+      "tags": [
+        "Python",
+        "React",
+        "Docker"
+      ],
+      "postedAt": "2026-01-06T23:15:33.986Z"
+    },
+    {
+      "title": "ML Intern",
+      "company": "698fb095f24d470c0fccb834",
+      "description": "Work on ML Intern tasks at Company 4",
+      "location": "Remote",
+      "stipend": 10000,
+      "durationWeeks": 8,
+      "tags": [
+        "ML",
+        "React",
+        "Data"
+      ],
+      "postedAt": "2026-01-11T23:15:33.986Z"
+    },
+    {
+      "title": "Data Science Intern",
+      "company": "698fb095f24d470c0fccb833",
+      "description": "Work on Data Science Intern tasks at Company 3",
+      "location": "Chennai",
+      "stipend": 5000,
+      "durationWeeks": 16,
+      "tags": [
+        "DevOps"
+      ],
+      "postedAt": "2026-01-13T23:15:33.986Z"
+    },
+    {
+      "title": "DevOps Intern",
+      "company": "698fb095f24d470c0fccb836",
+      "description": "Work on DevOps Intern tasks at Company 6",
+      "location": "Mumbai",
+      "stipend": 0,
+      "durationWeeks": 12,
+      "tags": [
+        "Python",
+        "DevOps",
+        "ML"
+      ],
+      "postedAt": "2026-01-05T23:15:33.986Z"
+    },
+    {
+      "title": "Product Intern",
+      "company": "698fb095f24d470c0fccb83a",
+      "description": "Work on Product Intern tasks at Company 10",
+      "location": "Bengaluru",
+      "stipend": 15000,
+      "durationWeeks": 8,
+      "tags": [
+        "DevOps"
+      ],
+      "postedAt": "2025-12-29T23:15:33.986Z"
+    },
+    {
+      "title": "Frontend Intern",
+      "company": "698fb095f24d470c0fccb836",
+      "description": "Work on Frontend Intern tasks at Company 6",
+      "location": "Mumbai",
+      "stipend": 15000,
+      "durationWeeks": 8,
+      "tags": [
+        "React",
+        "Node"
+      ],
+      "postedAt": "2025-12-20T23:15:33.986Z"
+    },
+    {
+      "title": "Backend Intern",
+      "company": "698fb095f24d470c0fccb834",
+      "description": "Work on Backend Intern tasks at Company 4",
+      "location": "Remote",
+      "stipend": 5000,
+      "durationWeeks": 8,
+      "tags": [
+        "Node",
+        "React"
+      ],
+      "postedAt": "2026-01-15T23:15:33.986Z"
+    },
+    {
+      "title": "Fullstack Intern",
+      "company": "698fb095f24d470c0fccb83c",
+      "description": "Work on Fullstack Intern tasks at Company 12",
+      "location": "Delhi",
+      "stipend": 0,
+      "durationWeeks": 10,
+      "tags": [
+        "Node",
+        "DevOps",
+        "Data"
+      ],
+      "postedAt": "2025-12-24T23:15:33.986Z"
+    },
+    {
+      "title": "ML Intern",
+      "company": "698fb095f24d470c0fccb83c",
+      "description": "Work on ML Intern tasks at Company 12",
+      "location": "Delhi",
+      "stipend": 5000,
+      "durationWeeks": 12,
+      "tags": [
+        "Node",
+        "ML"
+      ],
+      "postedAt": "2025-12-30T23:15:33.986Z"
+    },
+    {
+      "title": "Data Science Intern",
+      "company": "698fb095f24d470c0fccb833",
+      "description": "Work on Data Science Intern tasks at Company 3",
+      "location": "Chennai",
+      "stipend": 10000,
+      "durationWeeks": 8,
+      "tags": [
+        "DevOps"
+      ],
+      "postedAt": "2026-01-07T23:15:33.986Z"
+    },
+    {
+      "title": "DevOps Intern",
+      "company": "698fb095f24d470c0fccb832",
+      "description": "Work on DevOps Intern tasks at Company 2",
+      "location": "Delhi",
+      "stipend": 10000,
+      "durationWeeks": 10,
+      "tags": [
+        "ML"
+      ],
+      "postedAt": "2026-02-08T23:15:33.986Z"
+    },
+    {
+      "title": "Product Intern",
+      "company": "698fb095f24d470c0fccb838",
+      "description": "Work on Product Intern tasks at Company 8",
+      "location": "Chennai",
+      "stipend": 0,
+      "durationWeeks": 8,
+      "tags": [
+        "Docker",
+        "ML",
+        "DevOps"
+      ],
+      "postedAt": "2026-02-01T23:15:33.986Z"
+    },
+    {
+      "title": "Frontend Intern",
+      "company": "698fb095f24d470c0fccb83b",
+      "description": "Work on Frontend Intern tasks at Company 11",
+      "location": "Mumbai",
+      "stipend": 5000,
+      "durationWeeks": 12,
+      "tags": [
+        "Node"
+      ],
+      "postedAt": "2025-12-25T23:15:33.986Z"
+    },
+    {
+      "title": "Backend Intern",
+      "company": "698fb095f24d470c0fccb837",
+      "description": "Work on Backend Intern tasks at Company 7",
+      "location": "Delhi",
+      "stipend": 0,
+      "durationWeeks": 12,
+      "tags": [
+        "Kubernetes",
+        "ML"
+      ],
+      "postedAt": "2025-12-23T23:15:33.986Z"
+    },
+    {
+      "title": "Fullstack Intern",
+      "company": "698fb095f24d470c0fccb83c",
+      "description": "Work on Fullstack Intern tasks at Company 12",
+      "location": "Delhi",
+      "stipend": 5000,
+      "durationWeeks": 10,
+      "tags": [
+        "ML"
+      ],
+      "postedAt": "2026-02-11T23:15:33.986Z"
+    },
+    {
+      "title": "ML Intern",
+      "company": "698fb095f24d470c0fccb83a",
+      "description": "Work on ML Intern tasks at Company 10",
+      "location": "Bengaluru",
+      "stipend": 5000,
+      "durationWeeks": 10,
+      "tags": [
+        "DevOps",
+        "React"
+      ],
+      "postedAt": "2026-02-12T23:15:33.986Z"
+    },
+    {
+      "title": "Data Science Intern",
+      "company": "698fb095f24d470c0fccb835",
+      "description": "Work on Data Science Intern tasks at Company 5",
+      "location": "Bengaluru",
+      "stipend": 15000,
+      "durationWeeks": 10,
+      "tags": [
+        "DevOps",
+        "Python"
+      ],
+      "postedAt": "2026-01-01T23:15:33.986Z"
+    },
+    {
+      "title": "DevOps Intern",
+      "company": "698fb095f24d470c0fccb834",
+      "description": "Work on DevOps Intern tasks at Company 4",
+      "location": "Remote",
+      "stipend": 5000,
+      "durationWeeks": 16,
+      "tags": [
+        "ML",
+        "Python"
+      ],
+      "postedAt": "2025-12-25T23:15:33.986Z"
+    },
+    {
+      "title": "Product Intern",
+      "company": "698fb095f24d470c0fccb83b",
+      "description": "Work on Product Intern tasks at Company 11",
+      "location": "Mumbai",
+      "stipend": 15000,
+      "durationWeeks": 8,
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Docker"
+      ],
+      "postedAt": "2025-12-21T23:15:33.986Z"
+    },
+    {
+      "title": "Frontend Intern",
+      "company": "698fb095f24d470c0fccb831",
+      "description": "Work on Frontend Intern tasks at Company 1",
+      "location": "Mumbai",
+      "stipend": 0,
+      "durationWeeks": 16,
+      "tags": [
+        "ML",
+        "Docker",
+        "DevOps"
+      ],
+      "postedAt": "2026-01-16T23:15:33.986Z"
+    },
+    {
+      "title": "Backend Intern",
+      "company": "698fb095f24d470c0fccb837",
+      "description": "Work on Backend Intern tasks at Company 7",
+      "location": "Delhi",
+      "stipend": 5000,
+      "durationWeeks": 8,
+      "tags": [
+        "Kubernetes",
+        "Data"
+      ],
+      "postedAt": "2026-02-13T23:15:33.986Z"
+    },
+    {
+      "title": "Fullstack Intern",
+      "company": "698fb095f24d470c0fccb83c",
+      "description": "Work on Fullstack Intern tasks at Company 12",
+      "location": "Delhi",
+      "stipend": 0,
+      "durationWeeks": 12,
+      "tags": [
+        "Data",
+        "Node",
+        "DevOps"
+      ],
+      "postedAt": "2025-12-31T23:15:33.986Z"
+    },
+    {
+      "title": "ML Intern",
+      "company": "698fb095f24d470c0fccb832",
+      "description": "Work on ML Intern tasks at Company 2",
+      "location": "Delhi",
+      "stipend": 15000,
+      "durationWeeks": 8,
+      "tags": [
+        "Python",
+        "Docker"
+      ],
+      "postedAt": "2026-01-16T23:15:33.986Z"
+    },
+    {
+      "title": "Data Science Intern",
+      "company": "698fb095f24d470c0fccb831",
+      "description": "Work on Data Science Intern tasks at Company 1",
+      "location": "Mumbai",
+      "stipend": 0,
+      "durationWeeks": 16,
+      "tags": [
+        "React",
+        "ML",
+        "DevOps"
+      ],
+      "postedAt": "2025-12-23T23:15:33.986Z"
+    },
+    {
+      "title": "DevOps Intern",
+      "company": "698fb095f24d470c0fccb83a",
+      "description": "Work on DevOps Intern tasks at Company 10",
+      "location": "Bengaluru",
+      "stipend": 5000,
+      "durationWeeks": 10,
+      "tags": [
+        "Python",
+        "React",
+        "Node"
+      ],
+      "postedAt": "2026-01-24T23:15:33.986Z"
+    },
+    {
+      "title": "Product Intern",
+      "company": "698fb095f24d470c0fccb835",
+      "description": "Work on Product Intern tasks at Company 5",
+      "location": "Bengaluru",
+      "stipend": 5000,
+      "durationWeeks": 16,
+      "tags": [
+        "Kubernetes",
+        "ML"
+      ],
+      "postedAt": "2025-12-26T23:15:33.986Z"
+    },
+    {
+      "title": "Frontend Intern",
+      "company": "698fb095f24d470c0fccb83c",
+      "description": "Work on Frontend Intern tasks at Company 12",
+      "location": "Delhi",
+      "stipend": 15000,
+      "durationWeeks": 8,
+      "tags": [
+        "ML"
+      ],
+      "postedAt": "2026-01-02T23:15:33.986Z"
+    },
+    {
+      "title": "Backend Intern",
+      "company": "698fb095f24d470c0fccb834",
+      "description": "Work on Backend Intern tasks at Company 4",
+      "location": "Remote",
+      "stipend": 0,
+      "durationWeeks": 16,
+      "tags": [
+        "Data",
+        "React"
+      ],
+      "postedAt": "2026-01-31T23:15:33.986Z"
+    },
+    {
+      "title": "Fullstack Intern",
+      "company": "698fb095f24d470c0fccb835",
+      "description": "Work on Fullstack Intern tasks at Company 5",
+      "location": "Bengaluru",
+      "stipend": 15000,
+      "durationWeeks": 10,
+      "tags": [
+        "Docker"
+      ],
+      "postedAt": "2026-01-06T23:15:33.986Z"
+    },
+    {
+      "title": "ML Intern",
+      "company": "698fb095f24d470c0fccb834",
+      "description": "Work on ML Intern tasks at Company 4",
+      "location": "Remote",
+      "stipend": 0,
+      "durationWeeks": 8,
+      "tags": [
+        "DevOps",
+        "Kubernetes",
+        "React"
+      ],
+      "postedAt": "2026-01-29T23:15:33.986Z"
+    },
+    {
+      "title": "Data Science Intern",
+      "company": "698fb095f24d470c0fccb83a",
+      "description": "Work on Data Science Intern tasks at Company 10",
+      "location": "Bengaluru",
+      "stipend": 5000,
+      "durationWeeks": 10,
+      "tags": [
+        "Kubernetes",
+        "Data"
+      ],
+      "postedAt": "2026-01-28T23:15:33.986Z"
+    },
+    {
+      "title": "DevOps Intern",
+      "company": "698fb095f24d470c0fccb83c",
+      "description": "Work on DevOps Intern tasks at Company 12",
+      "location": "Delhi",
+      "stipend": 15000,
+      "durationWeeks": 12,
+      "tags": [
+        "Kubernetes",
+        "Python"
+      ],
+      "postedAt": "2026-01-07T23:15:33.986Z"
+    },
+    {
+      "title": "Product Intern",
+      "company": "698fb095f24d470c0fccb838",
+      "description": "Work on Product Intern tasks at Company 8",
+      "location": "Chennai",
+      "stipend": 0,
+      "durationWeeks": 12,
+      "tags": [
+        "DevOps",
+        "Docker"
+      ],
+      "postedAt": "2026-01-28T23:15:33.986Z"
+    },
+    {
+      "title": "Frontend Intern",
+      "company": "698fb095f24d470c0fccb837",
+      "description": "Work on Frontend Intern tasks at Company 7",
+      "location": "Delhi",
+      "stipend": 5000,
+      "durationWeeks": 16,
+      "tags": [
+        "Python",
+        "Node"
+      ],
+      "postedAt": "2025-12-21T23:15:33.986Z"
+    }
+  ],
+  "applications": [
+    {
+      "user": "698fb095f24d470c0fccb881",
+      "internship": "698fb095f24d470c0fccb88e",
+      "status": "applied",
+      "appliedAt": "2026-02-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85c",
+      "internship": "698fb095f24d470c0fccb8f5",
+      "status": "applied",
+      "appliedAt": "2026-01-30T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87f",
+      "internship": "698fb095f24d470c0fccb8b7",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb83e",
+      "internship": "698fb095f24d470c0fccb8fc",
+      "status": "applied",
+      "appliedAt": "2026-01-15T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb853",
+      "internship": "698fb095f24d470c0fccb8ab",
+      "status": "rejected",
+      "appliedAt": "2026-02-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84e",
+      "internship": "698fb095f24d470c0fccb8bc",
+      "status": "hired",
+      "appliedAt": "2026-01-21T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb869",
+      "internship": "698fb095f24d470c0fccb8b0",
+      "status": "rejected",
+      "appliedAt": "2026-01-29T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb847",
+      "internship": "698fb095f24d470c0fccb8ca",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-05T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb854",
+      "internship": "698fb095f24d470c0fccb89c",
+      "status": "rejected",
+      "appliedAt": "2026-01-23T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85b",
+      "internship": "698fb095f24d470c0fccb8ca",
+      "status": "applied",
+      "appliedAt": "2026-02-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb866",
+      "internship": "698fb095f24d470c0fccb8fa",
+      "status": "applied",
+      "appliedAt": "2026-02-07T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb857",
+      "internship": "698fb095f24d470c0fccb890",
+      "status": "applied",
+      "appliedAt": "2026-01-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85b",
+      "internship": "698fb095f24d470c0fccb8c3",
+      "status": "rejected",
+      "appliedAt": "2026-02-03T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85f",
+      "internship": "698fb095f24d470c0fccb8ea",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-05T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb861",
+      "internship": "698fb095f24d470c0fccb8e6",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-02T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb880",
+      "internship": "698fb095f24d470c0fccb8bb",
+      "status": "applied",
+      "appliedAt": "2026-01-20T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb880",
+      "internship": "698fb095f24d470c0fccb8d2",
+      "status": "hired",
+      "appliedAt": "2026-01-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84d",
+      "internship": "698fb095f24d470c0fccb8f0",
+      "status": "hired",
+      "appliedAt": "2026-01-05T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb872",
+      "internship": "698fb095f24d470c0fccb894",
+      "status": "hired",
+      "appliedAt": "2026-01-18T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb888",
+      "internship": "698fb095f24d470c0fccb8b7",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-21T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb870",
+      "internship": "698fb095f24d470c0fccb8db",
+      "status": "rejected",
+      "appliedAt": "2026-01-22T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb871",
+      "internship": "698fb095f24d470c0fccb897",
+      "status": "hired",
+      "appliedAt": "2026-01-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb845",
+      "internship": "698fb095f24d470c0fccb892",
+      "status": "applied",
+      "appliedAt": "2026-01-24T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86c",
+      "internship": "698fb095f24d470c0fccb8df",
+      "status": "rejected",
+      "appliedAt": "2026-01-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb873",
+      "internship": "698fb095f24d470c0fccb8fb",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-21T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb842",
+      "internship": "698fb095f24d470c0fccb897",
+      "status": "applied",
+      "appliedAt": "2026-01-15T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb884",
+      "internship": "698fb095f24d470c0fccb8ec",
+      "status": "hired",
+      "appliedAt": "2026-01-30T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb878",
+      "internship": "698fb095f24d470c0fccb8ab",
+      "status": "rejected",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb872",
+      "internship": "698fb095f24d470c0fccb89c",
+      "status": "applied",
+      "appliedAt": "2026-02-05T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb857",
+      "internship": "698fb095f24d470c0fccb88d",
+      "status": "hired",
+      "appliedAt": "2026-02-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb861",
+      "internship": "698fb095f24d470c0fccb895",
+      "status": "rejected",
+      "appliedAt": "2026-01-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87a",
+      "internship": "698fb095f24d470c0fccb8cd",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86c",
+      "internship": "698fb095f24d470c0fccb8a6",
+      "status": "applied",
+      "appliedAt": "2026-01-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb877",
+      "internship": "698fb095f24d470c0fccb8fd",
+      "status": "applied",
+      "appliedAt": "2026-02-03T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84f",
+      "internship": "698fb095f24d470c0fccb8cf",
+      "status": "rejected",
+      "appliedAt": "2026-01-18T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb844",
+      "internship": "698fb095f24d470c0fccb8f9",
+      "status": "rejected",
+      "appliedAt": "2026-02-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87a",
+      "internship": "698fb095f24d470c0fccb8fe",
+      "status": "applied",
+      "appliedAt": "2026-02-01T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb866",
+      "internship": "698fb095f24d470c0fccb900",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb846",
+      "internship": "698fb095f24d470c0fccb8bd",
+      "status": "hired",
+      "appliedAt": "2026-01-26T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb854",
+      "internship": "698fb095f24d470c0fccb899",
+      "status": "applied",
+      "appliedAt": "2026-01-27T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb880",
+      "internship": "698fb095f24d470c0fccb8da",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb861",
+      "internship": "698fb095f24d470c0fccb8e6",
+      "status": "hired",
+      "appliedAt": "2026-01-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb845",
+      "internship": "698fb095f24d470c0fccb8da",
+      "status": "applied",
+      "appliedAt": "2026-01-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb868",
+      "internship": "698fb095f24d470c0fccb8cf",
+      "status": "hired",
+      "appliedAt": "2026-01-26T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84e",
+      "internship": "698fb095f24d470c0fccb890",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb888",
+      "internship": "698fb095f24d470c0fccb88e",
+      "status": "rejected",
+      "appliedAt": "2026-01-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb886",
+      "internship": "698fb095f24d470c0fccb8f1",
+      "status": "hired",
+      "appliedAt": "2026-02-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb855",
+      "internship": "698fb095f24d470c0fccb8c9",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-29T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85d",
+      "internship": "698fb095f24d470c0fccb8ac",
+      "status": "hired",
+      "appliedAt": "2026-01-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb882",
+      "internship": "698fb095f24d470c0fccb8f1",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-02T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb83e",
+      "internship": "698fb095f24d470c0fccb8f2",
+      "status": "rejected",
+      "appliedAt": "2026-01-31T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85b",
+      "internship": "698fb095f24d470c0fccb8b0",
+      "status": "applied",
+      "appliedAt": "2026-02-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb858",
+      "internship": "698fb095f24d470c0fccb8eb",
+      "status": "rejected",
+      "appliedAt": "2026-02-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86c",
+      "internship": "698fb095f24d470c0fccb8e0",
+      "status": "applied",
+      "appliedAt": "2026-02-03T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb872",
+      "internship": "698fb095f24d470c0fccb8d4",
+      "status": "rejected",
+      "appliedAt": "2026-01-30T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86d",
+      "internship": "698fb095f24d470c0fccb88a",
+      "status": "rejected",
+      "appliedAt": "2026-01-26T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb850",
+      "internship": "698fb095f24d470c0fccb88d",
+      "status": "rejected",
+      "appliedAt": "2026-01-19T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87f",
+      "internship": "698fb095f24d470c0fccb8af",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-27T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb874",
+      "internship": "698fb095f24d470c0fccb8d3",
+      "status": "hired",
+      "appliedAt": "2026-01-28T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86c",
+      "internship": "698fb095f24d470c0fccb8cb",
+      "status": "hired",
+      "appliedAt": "2026-01-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb870",
+      "internship": "698fb095f24d470c0fccb8e0",
+      "status": "hired",
+      "appliedAt": "2026-02-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84c",
+      "internship": "698fb095f24d470c0fccb8cd",
+      "status": "hired",
+      "appliedAt": "2026-01-24T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85e",
+      "internship": "698fb095f24d470c0fccb8f8",
+      "status": "hired",
+      "appliedAt": "2026-01-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb844",
+      "internship": "698fb095f24d470c0fccb892",
+      "status": "rejected",
+      "appliedAt": "2026-01-28T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb888",
+      "internship": "698fb095f24d470c0fccb8b4",
+      "status": "applied",
+      "appliedAt": "2026-01-27T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb885",
+      "internship": "698fb095f24d470c0fccb8bb",
+      "status": "applied",
+      "appliedAt": "2026-01-20T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb888",
+      "internship": "698fb095f24d470c0fccb8cd",
+      "status": "applied",
+      "appliedAt": "2026-01-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb864",
+      "internship": "698fb095f24d470c0fccb8ce",
+      "status": "applied",
+      "appliedAt": "2026-01-27T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb882",
+      "internship": "698fb095f24d470c0fccb8ac",
+      "status": "rejected",
+      "appliedAt": "2026-01-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb867",
+      "internship": "698fb095f24d470c0fccb8ea",
+      "status": "rejected",
+      "appliedAt": "2026-01-17T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86e",
+      "internship": "698fb095f24d470c0fccb89e",
+      "status": "rejected",
+      "appliedAt": "2026-01-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb862",
+      "internship": "698fb095f24d470c0fccb8ff",
+      "status": "rejected",
+      "appliedAt": "2026-01-22T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86a",
+      "internship": "698fb095f24d470c0fccb8ab",
+      "status": "rejected",
+      "appliedAt": "2026-01-15T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb873",
+      "internship": "698fb095f24d470c0fccb8ad",
+      "status": "applied",
+      "appliedAt": "2026-01-30T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb885",
+      "internship": "698fb095f24d470c0fccb8a3",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb849",
+      "internship": "698fb095f24d470c0fccb8e4",
+      "status": "hired",
+      "appliedAt": "2026-02-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84c",
+      "internship": "698fb095f24d470c0fccb8d4",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85e",
+      "internship": "698fb095f24d470c0fccb8ea",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87d",
+      "internship": "698fb095f24d470c0fccb8fd",
+      "status": "rejected",
+      "appliedAt": "2026-02-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb887",
+      "internship": "698fb095f24d470c0fccb8c6",
+      "status": "applied",
+      "appliedAt": "2026-01-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb883",
+      "internship": "698fb095f24d470c0fccb89c",
+      "status": "hired",
+      "appliedAt": "2026-01-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb879",
+      "internship": "698fb095f24d470c0fccb88a",
+      "status": "rejected",
+      "appliedAt": "2026-01-28T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb856",
+      "internship": "698fb095f24d470c0fccb8f3",
+      "status": "hired",
+      "appliedAt": "2026-02-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb83e",
+      "internship": "698fb095f24d470c0fccb8b7",
+      "status": "applied",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb863",
+      "internship": "698fb095f24d470c0fccb8d1",
+      "status": "rejected",
+      "appliedAt": "2026-02-05T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb83e",
+      "internship": "698fb095f24d470c0fccb8ab",
+      "status": "rejected",
+      "appliedAt": "2026-01-24T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb855",
+      "internship": "698fb095f24d470c0fccb8c5",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-30T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86e",
+      "internship": "698fb095f24d470c0fccb8b1",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-31T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87a",
+      "internship": "698fb095f24d470c0fccb8ce",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb855",
+      "internship": "698fb095f24d470c0fccb8d6",
+      "status": "rejected",
+      "appliedAt": "2026-01-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb853",
+      "internship": "698fb095f24d470c0fccb8f7",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb872",
+      "internship": "698fb095f24d470c0fccb8ec",
+      "status": "rejected",
+      "appliedAt": "2026-01-05T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb83e",
+      "internship": "698fb095f24d470c0fccb8d4",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb884",
+      "internship": "698fb095f24d470c0fccb8dd",
+      "status": "rejected",
+      "appliedAt": "2026-01-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb859",
+      "internship": "698fb095f24d470c0fccb8b7",
+      "status": "hired",
+      "appliedAt": "2026-01-15T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84b",
+      "internship": "698fb095f24d470c0fccb8a0",
+      "status": "rejected",
+      "appliedAt": "2026-02-03T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb879",
+      "internship": "698fb095f24d470c0fccb8fa",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-07T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85d",
+      "internship": "698fb095f24d470c0fccb8d5",
+      "status": "hired",
+      "appliedAt": "2026-02-02T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb887",
+      "internship": "698fb095f24d470c0fccb896",
+      "status": "hired",
+      "appliedAt": "2026-02-03T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86f",
+      "internship": "698fb095f24d470c0fccb898",
+      "status": "rejected",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb848",
+      "internship": "698fb095f24d470c0fccb8cc",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-16T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb840",
+      "internship": "698fb095f24d470c0fccb891",
+      "status": "applied",
+      "appliedAt": "2026-01-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb872",
+      "internship": "698fb095f24d470c0fccb8f7",
+      "status": "hired",
+      "appliedAt": "2026-02-01T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb879",
+      "internship": "698fb095f24d470c0fccb8df",
+      "status": "rejected",
+      "appliedAt": "2026-01-21T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb888",
+      "internship": "698fb095f24d470c0fccb89c",
+      "status": "applied",
+      "appliedAt": "2026-01-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb888",
+      "internship": "698fb095f24d470c0fccb8f8",
+      "status": "rejected",
+      "appliedAt": "2026-01-29T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb848",
+      "internship": "698fb095f24d470c0fccb8d0",
+      "status": "rejected",
+      "appliedAt": "2026-01-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb842",
+      "internship": "698fb095f24d470c0fccb8ee",
+      "status": "hired",
+      "appliedAt": "2026-01-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85e",
+      "internship": "698fb095f24d470c0fccb894",
+      "status": "rejected",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86c",
+      "internship": "698fb095f24d470c0fccb899",
+      "status": "hired",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb885",
+      "internship": "698fb095f24d470c0fccb8bf",
+      "status": "applied",
+      "appliedAt": "2026-01-16T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb844",
+      "internship": "698fb095f24d470c0fccb8b5",
+      "status": "rejected",
+      "appliedAt": "2026-01-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb845",
+      "internship": "698fb095f24d470c0fccb88e",
+      "status": "applied",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb850",
+      "internship": "698fb095f24d470c0fccb8a0",
+      "status": "applied",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb854",
+      "internship": "698fb095f24d470c0fccb8d8",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-01T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84e",
+      "internship": "698fb095f24d470c0fccb8ae",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb887",
+      "internship": "698fb095f24d470c0fccb8e0",
+      "status": "applied",
+      "appliedAt": "2026-01-24T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb860",
+      "internship": "698fb095f24d470c0fccb8c6",
+      "status": "rejected",
+      "appliedAt": "2026-02-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb871",
+      "internship": "698fb095f24d470c0fccb8b6",
+      "status": "applied",
+      "appliedAt": "2026-02-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb853",
+      "internship": "698fb095f24d470c0fccb891",
+      "status": "rejected",
+      "appliedAt": "2026-02-01T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb869",
+      "internship": "698fb095f24d470c0fccb8f0",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-21T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb881",
+      "internship": "698fb095f24d470c0fccb8d6",
+      "status": "applied",
+      "appliedAt": "2026-02-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb876",
+      "internship": "698fb095f24d470c0fccb897",
+      "status": "applied",
+      "appliedAt": "2026-01-31T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb855",
+      "internship": "698fb095f24d470c0fccb892",
+      "status": "rejected",
+      "appliedAt": "2026-01-29T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb858",
+      "internship": "698fb095f24d470c0fccb8ce",
+      "status": "rejected",
+      "appliedAt": "2026-02-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86c",
+      "internship": "698fb095f24d470c0fccb8f0",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-26T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb878",
+      "internship": "698fb095f24d470c0fccb8a1",
+      "status": "applied",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb850",
+      "internship": "698fb095f24d470c0fccb8b9",
+      "status": "rejected",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85f",
+      "internship": "698fb095f24d470c0fccb895",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb83e",
+      "internship": "698fb095f24d470c0fccb8ac",
+      "status": "hired",
+      "appliedAt": "2026-01-20T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb868",
+      "internship": "698fb095f24d470c0fccb8f4",
+      "status": "applied",
+      "appliedAt": "2026-01-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87d",
+      "internship": "698fb095f24d470c0fccb8c7",
+      "status": "hired",
+      "appliedAt": "2026-01-24T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb850",
+      "internship": "698fb095f24d470c0fccb895",
+      "status": "hired",
+      "appliedAt": "2026-01-29T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb848",
+      "internship": "698fb095f24d470c0fccb8fa",
+      "status": "rejected",
+      "appliedAt": "2026-01-30T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb857",
+      "internship": "698fb095f24d470c0fccb892",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb841",
+      "internship": "698fb095f24d470c0fccb8d0",
+      "status": "rejected",
+      "appliedAt": "2026-01-18T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb851",
+      "internship": "698fb095f24d470c0fccb8d6",
+      "status": "applied",
+      "appliedAt": "2026-01-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86d",
+      "internship": "698fb095f24d470c0fccb8f2",
+      "status": "hired",
+      "appliedAt": "2026-01-24T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb884",
+      "internship": "698fb095f24d470c0fccb8e0",
+      "status": "hired",
+      "appliedAt": "2026-01-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb858",
+      "internship": "698fb095f24d470c0fccb88b",
+      "status": "rejected",
+      "appliedAt": "2026-01-17T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86f",
+      "internship": "698fb095f24d470c0fccb8dd",
+      "status": "rejected",
+      "appliedAt": "2026-02-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb864",
+      "internship": "698fb095f24d470c0fccb8c7",
+      "status": "hired",
+      "appliedAt": "2026-01-23T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86e",
+      "internship": "698fb095f24d470c0fccb8d1",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb878",
+      "internship": "698fb095f24d470c0fccb8f1",
+      "status": "hired",
+      "appliedAt": "2026-01-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb875",
+      "internship": "698fb095f24d470c0fccb89a",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb874",
+      "internship": "698fb095f24d470c0fccb8ca",
+      "status": "hired",
+      "appliedAt": "2026-01-26T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84e",
+      "internship": "698fb095f24d470c0fccb8a2",
+      "status": "hired",
+      "appliedAt": "2026-01-14T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84e",
+      "internship": "698fb095f24d470c0fccb8d6",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86b",
+      "internship": "698fb095f24d470c0fccb8aa",
+      "status": "rejected",
+      "appliedAt": "2026-01-29T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb83f",
+      "internship": "698fb095f24d470c0fccb8a1",
+      "status": "rejected",
+      "appliedAt": "2026-01-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84a",
+      "internship": "698fb095f24d470c0fccb8a2",
+      "status": "rejected",
+      "appliedAt": "2026-02-01T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85a",
+      "internship": "698fb095f24d470c0fccb8b7",
+      "status": "applied",
+      "appliedAt": "2026-02-05T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb849",
+      "internship": "698fb095f24d470c0fccb8fd",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-15T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85c",
+      "internship": "698fb095f24d470c0fccb8a4",
+      "status": "hired",
+      "appliedAt": "2026-01-21T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb846",
+      "internship": "698fb095f24d470c0fccb89a",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb845",
+      "internship": "698fb095f24d470c0fccb8de",
+      "status": "rejected",
+      "appliedAt": "2026-01-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb862",
+      "internship": "698fb095f24d470c0fccb8ca",
+      "status": "rejected",
+      "appliedAt": "2026-02-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85b",
+      "internship": "698fb095f24d470c0fccb8eb",
+      "status": "hired",
+      "appliedAt": "2026-01-24T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84c",
+      "internship": "698fb095f24d470c0fccb894",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87f",
+      "internship": "698fb095f24d470c0fccb8a6",
+      "status": "applied",
+      "appliedAt": "2026-01-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb851",
+      "internship": "698fb095f24d470c0fccb8d9",
+      "status": "hired",
+      "appliedAt": "2026-01-31T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb858",
+      "internship": "698fb095f24d470c0fccb8f6",
+      "status": "applied",
+      "appliedAt": "2026-01-06T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb840",
+      "internship": "698fb095f24d470c0fccb893",
+      "status": "hired",
+      "appliedAt": "2026-01-26T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb840",
+      "internship": "698fb095f24d470c0fccb901",
+      "status": "applied",
+      "appliedAt": "2026-01-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb854",
+      "internship": "698fb095f24d470c0fccb8ce",
+      "status": "hired",
+      "appliedAt": "2026-02-08T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb876",
+      "internship": "698fb095f24d470c0fccb900",
+      "status": "shortlisted",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb863",
+      "internship": "698fb095f24d470c0fccb89c",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-16T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86f",
+      "internship": "698fb095f24d470c0fccb88d",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-28T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb886",
+      "internship": "698fb095f24d470c0fccb8ee",
+      "status": "applied",
+      "appliedAt": "2026-02-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87c",
+      "internship": "698fb095f24d470c0fccb8e6",
+      "status": "applied",
+      "appliedAt": "2026-01-28T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85f",
+      "internship": "698fb095f24d470c0fccb8d2",
+      "status": "rejected",
+      "appliedAt": "2026-01-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb852",
+      "internship": "698fb095f24d470c0fccb8a1",
+      "status": "hired",
+      "appliedAt": "2026-02-04T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb875",
+      "internship": "698fb095f24d470c0fccb8e9",
+      "status": "hired",
+      "appliedAt": "2026-01-27T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb855",
+      "internship": "698fb095f24d470c0fccb88c",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-23T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85b",
+      "internship": "698fb095f24d470c0fccb8df",
+      "status": "hired",
+      "appliedAt": "2026-01-07T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb886",
+      "internship": "698fb095f24d470c0fccb898",
+      "status": "rejected",
+      "appliedAt": "2026-01-14T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb884",
+      "internship": "698fb095f24d470c0fccb8a3",
+      "status": "rejected",
+      "appliedAt": "2026-01-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb863",
+      "internship": "698fb095f24d470c0fccb89c",
+      "status": "applied",
+      "appliedAt": "2026-02-11T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85a",
+      "internship": "698fb095f24d470c0fccb8f8",
+      "status": "hired",
+      "appliedAt": "2026-01-28T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb84d",
+      "internship": "698fb095f24d470c0fccb8d1",
+      "status": "applied",
+      "appliedAt": "2026-02-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb855",
+      "internship": "698fb095f24d470c0fccb89e",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb843",
+      "internship": "698fb095f24d470c0fccb8d2",
+      "status": "rejected",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb884",
+      "internship": "698fb095f24d470c0fccb8bc",
+      "status": "applied",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87b",
+      "internship": "698fb095f24d470c0fccb8a8",
+      "status": "rejected",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87f",
+      "internship": "698fb095f24d470c0fccb88d",
+      "status": "rejected",
+      "appliedAt": "2026-01-27T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb85c",
+      "internship": "698fb095f24d470c0fccb8bf",
+      "status": "hired",
+      "appliedAt": "2026-01-29T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb879",
+      "internship": "698fb095f24d470c0fccb901",
+      "status": "applied",
+      "appliedAt": "2026-01-26T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb862",
+      "internship": "698fb095f24d470c0fccb8cb",
+      "status": "applied",
+      "appliedAt": "2026-01-23T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb855",
+      "internship": "698fb095f24d470c0fccb8a2",
+      "status": "applied",
+      "appliedAt": "2026-01-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb852",
+      "internship": "698fb095f24d470c0fccb8ff",
+      "status": "rejected",
+      "appliedAt": "2026-01-22T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb859",
+      "internship": "698fb095f24d470c0fccb8cb",
+      "status": "applied",
+      "appliedAt": "2026-01-25T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb850",
+      "internship": "698fb095f24d470c0fccb8a5",
+      "status": "rejected",
+      "appliedAt": "2026-01-19T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb86b",
+      "internship": "698fb095f24d470c0fccb8a0",
+      "status": "shortlisted",
+      "appliedAt": "2026-01-10T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb877",
+      "internship": "698fb095f24d470c0fccb88a",
+      "status": "rejected",
+      "appliedAt": "2026-01-09T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb870",
+      "internship": "698fb095f24d470c0fccb8f2",
+      "status": "hired",
+      "appliedAt": "2026-01-28T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb859",
+      "internship": "698fb095f24d470c0fccb8d0",
+      "status": "hired",
+      "appliedAt": "2026-01-25T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb87f",
+      "internship": "698fb095f24d470c0fccb8fe",
+      "status": "rejected",
+      "appliedAt": "2026-02-12T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb871",
+      "internship": "698fb095f24d470c0fccb8f9",
+      "status": "hired",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb882",
+      "internship": "698fb095f24d470c0fccb8c5",
+      "status": "rejected",
+      "appliedAt": "2026-02-05T23:15:33.998Z"
+    },
+    {
+      "user": "698fb095f24d470c0fccb864",
+      "internship": "698fb095f24d470c0fccb8f6",
+      "status": "rejected",
+      "appliedAt": "2026-02-13T23:15:33.998Z"
+    }
+  ]
+}

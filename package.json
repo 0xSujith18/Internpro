@@ -1,0 +1,9 @@
+{
+  "name": "internpro-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "npm --prefix client install && npm --prefix server install",
+    "dev": "node dev.js"
+  }
+}
